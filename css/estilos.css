@@ -1,0 +1,364 @@
+@charset "UTF-8";
+/* Variables */
+/* Generales */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 50%;
+}
+
+:root {
+  --negro: #181A1A;
+  --azul: #96D9E0;
+  --blanco: white;
+  --oscuro: black;
+  --azulclaro: #A6FFFF;
+}
+
+a {
+  text-decoration: none;
+  color: var(--azul);
+}
+
+body {
+  background-color: var(--negro);
+}
+
+.tit {
+  color: var(--azul);
+}
+
+video {
+  width: 100%;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  text-align: center;
+  justify-content: center;
+  padding: 15px;
+  background-color: var(--oscuro);
+}
+.header .nav {
+  display: block;
+  align-items: center;
+}
+.header .nav a {
+  display: block;
+  margin: 5px 0;
+}
+.header .nav a:hover, .header .nav a.active {
+  color: var(--blanco);
+}
+
+@media (min-width: 768px) {
+  .header .nav a {
+    display: inline;
+    padding: 5px;
+  }
+}
+.trailerSeccion {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.trailerSeccion video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 0;
+}
+.trailerSeccion .trailerOverlay {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.trailerSeccion .titTrailer {
+  color: var(--blanco);
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+.trailerSeccion .infoTrailer {
+  color: var(--blanco);
+  font-size: 1rem;
+  margin: 0;
+}
+.trailerSeccion .tiempoTrailer {
+  color: var(--blanco);
+  font-size: 0.9rem;
+  margin: 0;
+}
+.trailerSeccion .botonTrailer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 12px 30px;
+  border-radius: 6px;
+  background-color: var(--azulclaro);
+  color: var(--oscuro);
+  text-decoration: none;
+}
+
+.seccionMasInfo {
+  width: 90%;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "sinopsis" "dire" "idiom" "masInfo";
+  text-align: center;
+  color: var(--blanco);
+  background-color: var(--oscuro);
+}
+.seccionMasInfo .sinopsis {
+  padding: 10px;
+  grid-area: sinopsis;
+  border: 1px solid var(--blanco);
+}
+.seccionMasInfo .sinopsis h4 {
+  color: var(--azulclaro);
+}
+.seccionMasInfo .direccionReparto {
+  padding: 10px;
+  grid-area: dire;
+  border: 1px solid var(--blanco);
+}
+.seccionMasInfo .direccionReparto h4 {
+  color: var(--azulclaro);
+}
+.seccionMasInfo .idiomas {
+  padding: 10px;
+  grid-area: idiom;
+  border: 1px solid var(--blanco);
+}
+.seccionMasInfo .idiomas h4 {
+  color: var(--azulclaro);
+}
+.seccionMasInfo .masInfo {
+  padding: 10px;
+  grid-area: masInfo;
+  border: 1px solid var(--blanco);
+}
+.seccionMasInfo .masInfo h4 {
+  color: var(--azulclaro);
+}
+
+@media (min-width: 768px) {
+  .seccionMasInfo {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "sinopsis dire" "idiom masInfo";
+  }
+}
+@media (min-width: 992px) {
+  .seccionMasInfo {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "sinopsis dire" "idiom dire" "masInfo masInfo";
+  }
+}
+/* Películas taquillas */
+.pelitaquillas {
+  margin: 20px auto;
+  text-align: center;
+}
+.pelitaquillas img {
+  display: block;
+  margin: 0 auto;
+  width: auto;
+  max-width: 400px;
+  height: 550px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.pelitaquillas .carousel-caption {
+  background-color: rgba(30, 30, 30, 0.85);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+/*Series hechizantes*/
+.serieshe {
+  margin: 20px auto;
+  text-align: center;
+}
+.serieshe img {
+  display: block;
+  margin: 0 auto;
+  width: auto;
+  max-width: 400px;
+  height: 550px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.serieshe .carousel-caption {
+  background-color: rgba(30, 30, 30, 0.85);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+/* Joyas */
+.joyas {
+  margin: 20px auto;
+  text-align: center;
+}
+.joyas img {
+  display: block;
+  margin: 0 auto;
+  width: auto;
+  max-width: 400px;
+  -o-object-position: center;
+     object-position: center;
+}
+.joyas .carousel-caption {
+  background-color: rgba(30, 30, 30, 0.85);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.episodios {
+  background-color: var(--oscuro);
+  padding: 30px 40px;
+  color: var(--blanco);
+}
+.episodios .episodiosGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+.episodios .epCard {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #111;
+  aspect-ratio: 16/9;
+}
+.episodios .epCard img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.episodios .epCard:hover img {
+  transform: scale(1.05);
+  filter: brightness(0.4);
+}
+.episodios .epCard .epOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px 12px 12px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.episodios .epCard .epNumero {
+  color: var(--azulclaro);
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.episodios .epCard .epTitulo {
+  display: block;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+.episodios .epCard .epDuracion {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 3px 7px;
+  border-radius: 4px;
+}
+
+@media (min-width: 576px) {
+  .episodios {
+    padding: 20px 16px;
+  }
+  .episodios .episodiosGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .episodios .epCard .epTitulo {
+    font-size: 0.8rem;
+  }
+}
+@media (min-width: 768px) {
+  .episodios {
+    padding: 25px 24px;
+  }
+  .episodios .episodiosGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+@media (min-width: 992px) {
+  .episodios .episodiosGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 1200px) {
+  .episodios .episodiosGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+/* Footer */
+.footer {
+  width: 90%;
+  margin: 50px auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "redes" "texto";
+  text-align: center;
+}
+.footer .footer-redes {
+  grid-area: redes;
+}
+.footer .footer-text {
+  grid-area: texto;
+  color: var(--blanco);
+  background-color: var();
+}
+
+@media (min-width: 768px) {
+  .footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "redes texto";
+  }
+}/*# sourceMappingURL=estilos.css.map */

@@ -1,0 +1,40 @@
+@use "./variables";
+
+/* Generales */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 50%;
+}
+
+:root {
+    --negro: #{variables.$negro};
+    --azul: #{variables.$azul};
+    --blanco: #{variables.$blanco};
+    --oscuro: #{variables.$oscuro};
+    --azulclaro: #{variables.$azulclaro};
+}
+
+a {
+    text-decoration: none;
+    color: var(--azul);
+}
+
+body {
+    background-color: var(--negro);
+}
+
+.tit {
+    color: var(--azul);
+}
+
+video {
+    width: 100%;
+}

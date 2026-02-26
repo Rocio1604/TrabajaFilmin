@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="active" href="#">Home</a>
+            <a href="./peliculas.html">Películas</a>
+            <a href="./series.html">Series</a>
+        </nav>
+    </header>
+
+    <!-- CARRUSEL PELÍCULAS TAQUILLA -->
+    <section class="pelitaquillas">
+        <h3 class="tit">Películas taquillas</h3>
+        <div id="carouselPeliculas" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner" id="slidesPeliculas"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselPeliculas" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselPeliculas" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- CARRUSEL SERIES HECHIZANTES -->
+    <section class="serieshe">
+        <h3 class="tit">Series hechizantes</h3>
+        <div id="carouselSeries" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner" id="slidesSeries"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselSeries" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselSeries" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- CARRUSEL JOYAS DEL CINE -->
+    <section class="joyas">
+        <h3 class="tit">Las joyas más deseadas del cine</h3>
+        <div id="carouselJoyas" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner" id="slidesJoyas"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselJoyas" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselJoyas" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-redes">
+            <a href="#"><img src="./images/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="./images/instagram.png" alt="Instagram"></a>
+            <a href="#"><img src="./images/linkedin.png" alt="LinkedIn"></a>
+        </div>
+        <div class="footer-text">
+            <p>Estamos comprometidos a ser la mejor página de series y películas del país</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function llenarCarrusel(datos, contenedorId) {
+            const contenedor = document.getElementById(contenedorId);
+            datos.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.classList.add('carousel-item');
+                if (index === 0) div.classList.add('active');
+                div.setAttribute('data-bs-interval', '3000');
+                div.innerHTML = `
+                    <a href="${item.tipo === 'película' ? './pelicula.html' : './serie.html'}">
+                        <img src="${item.imagen}" class="d-block w-100" alt="${item.titulo}">
+                    </a>
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>${item.titulo}</h5>
+                        <p>${item.descripcion}</p>
+                    </div>
+                `;
+                contenedor.appendChild(div);
+            });
+        }
+
+        fetch('./json/seriespelis.json')
+            .then(res => res.json())
+            .then(data => {
+                const todo = data.contenido;
+                const peliculasTaquilla = todo.filter(item => item.tipo === 'película' && item.categoria === 'taquilla');
+                llenarCarrusel(peliculasTaquilla, 'slidesPeliculas');
+                const seriesHechizantes = todo.filter(item => item.tipo === 'serie' && item.categoria === 'hechizante');
+                llenarCarrusel(seriesHechizantes, 'slidesSeries');
+                const joyas = todo.filter(item => item.categoria === 'joya del cine');
+                llenarCarrusel(joyas, 'slidesJoyas');
+            })
+            .catch(err => console.error('Error cargando el JSON:', err));
+    </script>
+</body>
+
+</html>

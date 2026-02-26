@@ -1,0 +1,121 @@
+.trailerSeccion {
+    
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+    video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+    }
+
+    .trailerOverlay {
+        position: absolute;
+        bottom: 60px;
+        left: 60px;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .titTrailer {
+        color: var(--blanco);
+        font-size: 2.5rem;
+        font-weight: bold;
+        margin: 0;
+    }
+
+    .infoTrailer {
+        color: var(--blanco);
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    .tiempoTrailer {
+        color: var(--blanco);
+        font-size: 0.9rem;
+        margin: 0;
+    }
+    .botonTrailer a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        padding: 12px 30px;
+        border-radius: 6px;
+        background-color: var(--azulclaro);
+        color: var(--oscuro);
+        text-decoration: none;
+    }
+}
+
+.seccionMasInfo{
+    width: 90%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "sinopsis" "dire" "idiom" "masInfo";
+    text-align: center;
+    color: var(--blanco);
+    background-color: var(--oscuro);
+
+    .sinopsis{
+        padding: 10px;
+        grid-area: sinopsis;
+        border: 1px solid var(--blanco);
+    }
+    .sinopsis h4{
+        color: var(--azulclaro);
+    }
+    .direccionReparto{
+        padding: 10px;
+        grid-area: dire;
+        border: 1px solid var(--blanco);
+    }
+    .direccionReparto h4{
+        color: var(--azulclaro);
+    }
+    .idiomas{
+        padding: 10px;
+        grid-area: idiom;
+        border: 1px solid var(--blanco);
+    }
+    .idiomas h4{
+        color: var(--azulclaro);
+    }
+    .masInfo{
+        padding: 10px;
+        grid-area: masInfo;
+        border: 1px solid var(--blanco);
+    }
+    .masInfo h4{
+        color: var(--azulclaro);
+    }
+}
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) { }
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: 768px) { 
+    .seccionMasInfo{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "sinopsis dire" "idiom masInfo";
+    }
+}
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) {
+    .seccionMasInfo{
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "sinopsis dire" "idiom dire" "masInfo masInfo";
+    }
+}
+
+// X-Large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) { }

@@ -1,0 +1,20 @@
+/*Series hechizantes*/
+
+.serieshe {
+    margin: 20px auto;
+    text-align: center;
+    img {
+        display: block;
+        margin: 0 auto;
+        width: auto;
+        max-width: 400px;
+        height: 550px;
+        object-fit: cover;
+        object-position: center;
+    }
+    .carousel-caption {
+        background-color: rgba(30, 30, 30, 0.85);
+        border-radius: 8px;
+        padding: 10px 16px;
+    }
+}

@@ -1,0 +1,44 @@
+/* Header */
+@use "./variables";
+.header{
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    padding: 15px;
+    background-color: var(--oscuro);
+    .nav{
+        display: block;
+        align-items: center; 
+        a{
+            display: block;
+            margin: 5px 0; 
+            &:hover,
+            &.active {
+                color: var(--blanco);
+            }
+        }
+       
+
+    }
+}
+
+// Small devices (landscape phones, 576px and up)
+@media (min-width: 576px) { }
+
+// Medium devices (tablets, 768px and up)
+@media (min-width: 768px) { 
+    .header{
+       .nav {
+            a {
+                display: inline;
+                padding: 5px;
+            }
+        }
+    }
+ }
+// Large devices (desktops, 992px and up)
+@media (min-width: 992px) {}
+
+// X-Large devices (large desktops, 1200px and up)
+@media (min-width: 1200px) { }
+

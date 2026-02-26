@@ -1,0 +1,65 @@
+{
+    "serie": {
+        "titulo": "La que se avecina",
+        "tipo": "serie",
+        "categoria": "comedia",
+        "imagen": "./images/la-que-se-avecina_seriep.jpg",
+        "descripcion": "Las disparatadas aventuras de los vecinos de la urbanización Mirador de Montepinar, donde los conflictos, enredos y situaciones absurdas son el pan de cada día.",
+        "temporada": 1,
+        "año": 2007,
+        "genero": "Comedia",
+        "pais": "España",
+        "creadores": "Alberto Caballero, Laura Caballero",
+        "episodios": [
+            {
+                "numero": 1,
+                "titulo": "Piloto: Bienvenidos a Montepinar",
+                "duracion": "50 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "Los nuevos vecinos de Mirador de Montepinar se conocen entre sí en una junta de vecinos que acaba convirtiéndose en un auténtico caos."
+            },
+            {
+                "numero": 2,
+                "titulo": "El ascensor",
+                "duracion": "48 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "Una avería en el ascensor deja atrapados a varios vecinos durante horas, sacando a relucir sus peores defectos y sus secretos más vergonzosos."
+            },
+            {
+                "numero": 3,
+                "titulo": "La derrama",
+                "duracion": "52 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "La comunidad debe hacer frente a una costosa derrama para arreglar la fachada, lo que desata una guerra de bandos entre los vecinos."
+            },
+            {
+                "numero": 4,
+                "titulo": "El garaje",
+                "duracion": "49 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "Una plaza de garaje se convierte en el origen de una batalla legal y personal entre dos familias del edificio."
+            },
+            {
+                "numero": 5,
+                "titulo": "La fiesta de la piscina",
+                "duracion": "51 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "La fiesta de verano de la comunidad termina en desastre cuando los vecinos empiezan a mezclar alcohol, celos y viejas rencillas."
+            },
+            {
+                "numero": 6,
+                "titulo": "El trastero",
+                "duracion": "47 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "El descubrimiento de objetos extraños en un trastero desata los rumores y conspiraciones entre los habitantes de Montepinar."
+            },
+            {
+                "numero": 7,
+                "titulo": "La junta extraordinaria",
+                "duracion": "53 min",
+                "imagen": "./images/la-que-se-avecina_seriep.jpg",
+                "descripcion": "Se convoca una junta extraordinaria para resolver todos los conflictos acumulados, pero la reunión acaba siendo la más caótica de la historia de la comunidad."
+            }
+        ]
+    }
+}

@@ -1,0 +1,171 @@
+{
+    "contenido": [{
+            "titulo": "Avatar",
+            "imagen": "./images/Avatar_peli.webp",
+            "descripcion": "Jake Sully llega a Pandora y se une a los Na'vi para defender su mundo.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "ciencia ficción"
+        },
+        {
+            "titulo": "Cars",
+            "imagen": "./images/Cars_peli.jpg",
+            "descripcion": "Rayo McQueen aprende que ganar no lo es todo en la vida.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "animación"
+        },
+        {
+            "titulo": "Dragon Ball Super: Broly",
+            "imagen": "./images/Dragon_ball.jpg",
+            "descripcion": "Goku y Vegeta se enfrentan al legendario guerrero Saiyajin Broly.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "animación"
+        },
+        {
+            "titulo": "Five Nights at Freddy's 2",
+            "imagen": "./images/fnaf_peli.jpg",
+            "descripcion": "El terror regresa a Freddy Fazbear's Pizza con animatrónicos aún más aterradores.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "terror"
+        },
+        {
+            "titulo": "Scary Movie",
+            "imagen": "./images/scary_movie.jpg",
+            "descripcion": "Una parodia hilarante de las películas de terror más famosas de los 90.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "comedia"
+        },
+        {
+            "titulo": "The VelociPastor",
+            "imagen": "./images/velocipastor_peli.jpg",
+            "descripcion": "Un sacerdote adquiere el poder de transformarse en un velocirraptor.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "acción"
+        },
+        {
+            "titulo": "Avengers Endgame",
+            "imagen": "./images/avengers.jpg",
+            "descripcion": "Los Vengadores se reúnen para revertir las acciones de Thanos.",
+            "tipo": "película",
+            "categoria": "taquilla",
+            "genero": "acción"
+        },
+        {
+            "titulo": "Piratas del Caribe",
+            "imagen": "./images/piratas_Del_Caribe.jpg",
+            "descripcion": "El capitán Jack Sparrow navega los mares en busca de aventuras y tesoros.",
+            "tipo": "película",
+            "categoria": "joya del cine",
+            "genero": "aventura"
+        },
+        {
+            "titulo": "El Exorcista",
+            "imagen": "./images/el_exorcista_pelicula.jpg",
+            "descripcion": "Una madre lucha por salvar a su hija poseída por una entidad demoníaca.",
+            "tipo": "película",
+            "categoria": "joya del cine",
+            "genero": "terror"
+        },
+        {
+            "titulo": "La Máscara",
+            "imagen": "./images/La_mascara_peli.jpg",
+            "descripcion": "Jim Carrey en su papel más icónico, combinando humor y efectos especiales revolucionarios.",
+            "tipo": "película",
+            "categoria": "joya del cine",
+            "genero": "comedia"
+        },
+        {
+            "titulo": "Stranger Things",
+            "imagen": "./images/stranger-things_serie.jpg",
+            "descripcion": "Un grupo de niños enfrenta fuerzas sobrenaturales en el pueblo de Hawkins.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "terror"
+        },
+        {
+            "titulo": "Wednesday",
+            "imagen": "./images/wensday_serie.jpg",
+            "descripcion": "Wednesday Addams resuelve misterios sobrenaturales en la academia Nevermore.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "terror"
+        },
+        {
+            "titulo": "Loki",
+            "imagen": "./images/loki_serie.jpg",
+            "descripcion": "El dios del engaño viaja por el tiempo trabajando para la Autoridad de Variación Temporal.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "acción"
+        },
+        {
+            "titulo": "Rick and Morty",
+            "imagen": "./images/Rick-and-morty_serie.webp",
+            "descripcion": "Un científico loco y su nieto viven aventuras interdimensionales alocadas.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "animación"
+        },
+        {
+            "titulo": "El Juego del Calamar",
+            "imagen": "./images/Juego_del_calamar.jpg",
+            "descripcion": "Cientos de personas en deuda compiten en juegos infantiles con premios letales.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "thriller"
+        },
+        {
+            "titulo": "CSI: Miami",
+            "imagen": "./images/csi-miami_serie.jpg",
+            "descripcion": "El equipo forense de Miami resuelve crímenes bajo el sol de Florida.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "thriller"
+        },
+        {
+            "titulo": "Hawaii Five-O",
+            "imagen": "./images/ncsi-hawai_serie.webp",
+            "descripcion": "Un equipo de élite policial protege las islas de Hawaii del crimen organizado.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "acción"
+        },
+        {
+            "titulo": "The Rookie",
+            "imagen": "./images/Rookie_serie.jpg",
+            "descripcion": "John Nolan se convierte en el oficial de policía novato más mayor de Los Ángeles.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "acción"
+        },
+        {
+            "titulo": "Aquí No Hay Quien Viva",
+            "imagen": "./images/aqui_no_ahi_quien_viva_serie.jpg",
+            "descripcion": "Las hilarantes aventuras de los vecinos de un edificio en Madrid.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "comedia"
+        },
+        {
+            "titulo": "La Que Se Avecina",
+            "imagen": "./images/la-que-se-avecina_serie.jpg",
+            "descripcion": "Los enredos y conflictos de los vecinos de la urbanización Mirador de Montepinar.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "comedia"
+        },
+        {
+            "titulo": "La Isla de las Tentaciones",
+            "imagen": "./images/la-isla_serie.jpg",
+            "descripcion": "Parejas ponen a prueba su amor conviviendo con solteros en una isla paradisíaca.",
+            "tipo": "serie",
+            "categoria": "hechizante",
+            "genero": "reality"
+        }
+    ]
+}

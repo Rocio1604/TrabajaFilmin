@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="./index.html">Home</a>
+            <a href="./peliculas.html">Películas</a>
+            <a class="active" href="#">Series</a>
+        </nav>
+    </header>
+
+    <section class="paginaSeries">
+        <h2 class="tit" style="text-align:center;">Series</h2>
+        <div class="filtros">
+            <input type="text" id="busqueda" placeholder="🔍 Buscar serie...">
+            <select id="filtroGenero">
+                <option value="">Todos los géneros</option>
+                <option value="acción">Acción</option>
+                <option value="animación">Animación</option>
+                <option value="comedia">Comedia</option>
+                <option value="reality">Reality</option>
+                <option value="terror">Terror</option>
+                <option value="thriller">Thriller</option>
+            </select>
+        </div>
+        <div class="seriesGrid" id="seriesGrid"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-redes">
+            <a href="#"><img src="./images/facebook.png" alt=""></a>
+            <a href="#"><img src="./images/instagram.png" alt=""></a>
+            <a href="#"><img src="./images/linkedin.png" alt=""></a>
+        </div>
+        <div class="footer-text">
+            <p>Estamos comprometidos a ser la mejor página de series y películas del país</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let todasLasSeries = [];
+
+        fetch('./json/seriespelis.json')
+            .then(res => res.json())
+            .then(data => {
+                todasLasSeries = data.contenido.filter(item => item.tipo === 'serie');
+                renderSeries(todasLasSeries);
+            })
+            .catch(err => console.error('Error:', err));
+
+        function renderSeries(series) {
+            const grid = document.getElementById('seriesGrid');
+            grid.innerHTML = '';
+
+            if (series.length === 0) {
+                grid.innerHTML = '<p class="no-resultados">No se encontraron series</p>';
+                return;
+            }
+
+            series.forEach(serie => {
+                const card = document.createElement('div');
+                card.classList.add('serieCard');
+                card.innerHTML = `
+                    <img src="${serie.imagen}" alt="${serie.titulo}">
+                    <div class="serieOverlay">
+                        <span class="serieTitulo">${serie.titulo}</span>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filtrar() {
+            const busqueda = document.getElementById('busqueda').value.toLowerCase();
+            const genero = document.getElementById('filtroGenero').value;
+
+            const resultado = todasLasSeries.filter(serie => {
+                const coincideTitulo = serie.titulo.toLowerCase().includes(busqueda);
+                const coincideGenero = genero === '' || serie.genero === genero;
+                return coincideTitulo && coincideGenero;
+            });
+
+            renderSeries(resultado);
+        }
+
+        document.getElementById('busqueda').addEventListener('input', filtrar);
+        document.getElementById('filtroGenero').addEventListener('change', filtrar);
+    </script>
+</body>
+
+</html>

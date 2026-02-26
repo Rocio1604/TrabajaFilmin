@@ -1,0 +1,33 @@
+/* Footer */
+.footer{
+    width: 90%;
+     margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 'redes' 'texto' ;
+    text-align: center;
+    .footer-redes{
+        grid-area: redes;
+    }
+
+    .footer-text{
+        grid-area: texto;
+        color: var(--blanco);
+        background-color: var();
+    }
+
+}
+
+@media (min-width: 576px) { }
+
+@media (min-width: 768px) { 
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr ;
+        grid-template-areas: 'redes texto';
+    }
+ }
+ 
+
+@media (min-width: 992px) { }
+@media (min-width: 1200px) { }
